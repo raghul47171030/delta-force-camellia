@@ -187,6 +187,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Delta Force · Updated 2026-12-07 · Shared under the MIT License*
+*Delta Force · Updated 2026-12-08 · Shared under the MIT License*
 
-<!-- rev 2026-12-07 -->
+<!-- rev 2026-12-08 -->
